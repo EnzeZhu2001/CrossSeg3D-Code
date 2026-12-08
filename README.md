@@ -14,18 +14,6 @@
 
 <p align="center"><strong>AAAI 2027</strong></p>
 
-Official code repository for **CrossSeg3D**, accepted by the AAAI Conference on Artificial Intelligence (AAAI 2027).
-
-## Authors
-
-Enze Zhu<sup>1,2,3,*</sup>, Kan Wei<sup>1,2,3,*</sup>, Yongkang Zou<sup>1,2,3,*</sup>, Xuyang Li<sup>1,2,3</sup>, Luxiao Xu<sup>1,2,3</sup>, Yunfeng Wan<sup>1,2,3</sup>, Kaibo Yang<sup>1,2,3</sup>, Zhan Chen<sup>1,2</sup>, Xiaoxuan Liu<sup>1,2,†</sup>, and Lei Wang<sup>1,2</sup>
-
-<sup>1</sup> Aerospace Information Research Institute, Chinese Academy of Sciences  
-<sup>2</sup> Key Laboratory of Target Cognition and Application Technology (TCAT)  
-<sup>3</sup> School of Electronic, Electrical and Communication Engineering, University of Chinese Academy of Sciences  
-
-<sup>*</sup> Equal contribution. <sup>†</sup> Corresponding author.
-
 ## Overview
 
 CrossSeg3D is a unified framework for online 3D instance segmentation across aerial, ground-level, and indoor scenarios. It formulates instance evolution as nonlinear spatiotemporal state estimation, addressing spatial scale variation and motion-induced temporal misalignment through a **Spatial Measurement Calibrator (SMC)** and a **Temporal State Predictor (TSP)**.
@@ -48,14 +36,10 @@ Thank you for your interest and patience. Stay tuned for updates!
 If you find our work useful, please consider citing:
 
 ```bibtex
-@inproceedings{zhu2027crossseg3d,
-  title     = {{CrossSeg3D}: Segment {3D} Instances Online across Embodiments
-               via Nonlinear Spatiotemporal State Estimation},
-  author    = {Zhu, Enze and Wei, Kan and Zou, Yongkang and Li, Xuyang
-               and Xu, Luxiao and Wan, Yunfeng and Yang, Kaibo and Chen, Zhan
-               and Liu, Xiaoxuan and Wang, Lei},
-  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
-  year      = {2027},
-  url       = {https://arxiv.org/abs/2612.10305}
+@article{zhu2026crossseg3dsegment3dinstances,
+  title={{CrossSeg3D}: Segment {3D} Instances Online across Embodiments via Nonlinear Spatiotemporal State Estimation},
+  author={Zhu, Enze and Wei, Kan and Zou, Yongkang and Li, Xuyang and Xu, Luxiao and Wan, Yunfeng and Yang, Kaibo and Chen, Zhan and Liu, Xiaoxuan and Wang, Lei},
+  journal={arXiv preprint arXiv:2612.10305},
+  year={2026}
 }
 ```

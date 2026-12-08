@@ -18,8 +18,6 @@
 
 CrossSeg3D is a unified framework for online 3D instance segmentation across aerial, ground-level, and indoor scenarios. It formulates instance evolution as nonlinear spatiotemporal state estimation, addressing spatial scale variation and motion-induced temporal misalignment through a **Spatial Measurement Calibrator (SMC)** and a **Temporal State Predictor (TSP)**.
 
-For more details, please see our [paper](https://arxiv.org/abs/2612.10305), [PDF](https://arxiv.org/pdf/2612.10305), and [project page](https://enzezhu2001.github.io/CrossSeg3D/).
-
 ## Release Status & TODO
 
 We are currently organizing the code and resources for public release. The following materials will be released progressively, with download links and usage instructions added as they become available.
